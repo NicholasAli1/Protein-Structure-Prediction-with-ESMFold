@@ -1,0 +1,28 @@
+ESM-2 Prediction Summary
+============================================================
+
+ID: sp|P00520|ABL1_HUMAN Tyrosine-protein kinase ABL1
+  Sequence Length: 1130
+  Embedding Shape: (1130, 480)
+  Prediction Time: 6.37s
+
+ID: sp|P01308|INS_HUMAN Insulin
+  Sequence Length: 110
+  Embedding Shape: (110, 480)
+  Prediction Time: 1.21s
+
+ID: sp|P04637|P53_HUMAN Cellular tumor antigen p53
+  Sequence Length: 393
+  Embedding Shape: (393, 480)
+  Prediction Time: 1.04s
+
+ID: sp|P62988|UB_HUMAN Ubiquitin
+  Sequence Length: 76
+  Embedding Shape: (76, 480)
+  Prediction Time: 0.71s
+
+ID: sp|P00533|EGFR_HUMAN Epidermal growth factor receptor
+  Sequence Length: 1209
+  Embedding Shape: (1209, 480)
+  Prediction Time: 5.95s
+

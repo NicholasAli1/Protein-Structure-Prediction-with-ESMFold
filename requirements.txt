@@ -1,0 +1,37 @@
+# Core ML frameworks
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+
+# ESM protein language models
+fair-esm==2.0.0
+biotite==1.5.0
+biopython==1.85
+
+# ESMFold dependencies (for systems with CUDA)
+# Note: Full ESMFold requires NVIDIA GPU and won't work on Mac
+# Use esm2_predict.py on Mac instead
+omegaconf>=2.3.0
+dm-tree>=0.1.9
+einops>=0.8.1
+ml-collections>=1.0.0
+
+# Training and utilities
+pytorch-lightning==2.5.0.post0
+torchmetrics==1.2.1
+
+# Visualization
+matplotlib==3.10.6
+seaborn>=0.13.2
+py3Dmol==2.5.3
+ipython>=9.0.0
+
+# Data handling
+numpy>=2.3.3
+scipy>=1.16.2
+pandas>=2.0.0
+
+# Utilities
+tqdm>=4.67.1
+pyyaml>=6.0.2
+requests>=2.32.0
